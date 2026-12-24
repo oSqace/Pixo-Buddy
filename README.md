@@ -26,7 +26,7 @@ You need Claude Code with support for plugin hook modules (built and tested on 2
 claude plugin install pixo-buddy --marketplace oSqace/Pixo-Buddy
 ```
 
-Then restart the app.
+If it says that Git is missing, install it from [git-scm.com](https://git-scm.com) first. Then restart the app.
 
 ## Commands
 
