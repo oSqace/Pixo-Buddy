@@ -1,0 +1,9 @@
+{
+  "name": "pixo-buddy",
+  "displayName": "Pixo Buddy by Space",
+  "version": "1.3.1",
+  "author": { "name": "Space" },
+  "icon": ".claude-plugin/icon.png",
+  "description": "A little purple pixel cat by your message box that walks along it, naps, and types while Claude works. Made by Space",
+  "types": "./types/index.d.ts"
+}
