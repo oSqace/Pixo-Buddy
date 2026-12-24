@@ -1,0 +1,13 @@
+{
+  "name": "pixo-mods",
+  "description": "Pixo Buddy, a little purple pixel cat for Claude Code",
+  "owner": { "name": "Space" },
+  "plugins": [
+    {
+      "name": "pixo-buddy",
+      "source": "./",
+      "author": { "name": "Space" },
+      "description": "A little purple pixel cat by your message box that walks along it, naps, and types while Claude works. Made by Space"
+    }
+  ]
+}
